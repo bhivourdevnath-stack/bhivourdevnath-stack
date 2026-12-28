@@ -26,15 +26,7 @@ Bivour Devnath Ankur
 </picture>
 
 ```
-Btw, my GitHub contribution graph is FAKE
-
-I was just trying to print my name on it using AI,
-but bro started cooking without a recipe and burned the whole kitchen
-
-So yeah, don't mistake me for some pro coder just because my graph looks cool
-
 I'm still learning, still breaking things, and still blaming AI for my crimes. 
-
 tho I'M a larper
 ```
 <hr>
